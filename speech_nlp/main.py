@@ -30,7 +30,7 @@ logger = logging.getLogger(__name__)
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     """Pre-load heavy ML models during startup."""
-    logger.info("🚀 Starting Speech Recognition & NLP Service")
+    logger.info("Starting Speech Recognition & NLP Service")
     logger.info(f"Environment : {settings.ENVIRONMENT}")
     logger.info(f"Whisper model : {settings.WHISPER_MODEL} ({settings.WHISPER_DEVICE})")
     logger.info(f"spaCy model   : {settings.SPACY_MODEL}")
@@ -49,10 +49,10 @@ async def lifespan(app: FastAPI):
     except Exception as exc:
         logger.warning(f"Could not pre-load spaCy at startup: {exc}")
 
-    logger.info("✅ Models loaded — service is ready")
+    logger.info("Models loaded - service is ready")
     yield
 
-    logger.info("👋 Shutting down Speech Recognition & NLP Service")
+    logger.info("Shutting down Speech Recognition & NLP Service")
 
 
 # ---------------------------------------------------------------------------

@@ -12,7 +12,8 @@ GET  /health                    — Service health check
 
 import asyncio
 import logging
-from fastapi import APIRouter, Depends, Header, HTTPException, status
+from fastapi import APIRouter, Depends, HTTPException, Security, status
+from fastapi.security import APIKeyHeader
 
 from app.config.settings import settings
 from app.models.schemas import (
@@ -41,17 +42,15 @@ router = APIRouter()
 # API-key authentication dependency
 # ---------------------------------------------------------------------------
 
-async def verify_api_key(authorization: str = Header(...)):
+api_key_header = APIKeyHeader(name="Authorization", auto_error=True)
+
+
+async def verify_api_key(authorization: str = Security(api_key_header)):
     """
     Validate the Authorization header.
-    Expected format: "Bearer <api-key>"
+    Accepts:  'Bearer member2-api-key'  or just  'member2-api-key'
     """
-    if not authorization.startswith("Bearer "):
-        raise HTTPException(
-            status_code=status.HTTP_401_UNAUTHORIZED,
-            detail="Invalid Authorization header format. Use 'Bearer <api-key>'",
-        )
-    token = authorization[len("Bearer "):].strip()
+    token = authorization.replace("Bearer ", "").strip()
     if token != settings.API_KEY:
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,

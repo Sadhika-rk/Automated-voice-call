@@ -1,0 +1,157 @@
+[
+  {
+    "id": "btech_cs",
+    "code": "CS",
+    "name": "Computer Science",
+    "full_name": "Bachelor of Technology in Computer Science and Engineering",
+    "degree": "B.Tech",
+    "duration": "4 years",
+    "total_seats": 120,
+    "description": "A comprehensive program covering algorithms, data structures, software engineering, artificial intelligence, machine learning, and computer networks. Students gain strong programming skills and industry-relevant knowledge.",
+    "eligibility": {
+      "min_marks_12th": 60.0,
+      "max_rank_general": 3000,
+      "max_rank_obc": 4500,
+      "max_rank_sc": 7000,
+      "max_rank_st": 9000,
+      "required_subjects": ["Physics", "Chemistry", "Mathematics"]
+    },
+    "fee_per_year": 450000,
+    "fee_breakdown": {
+      "tuition_fee": 400000,
+      "lab_fee": 20000,
+      "library_fee": 10000,
+      "other_charges": 20000
+    },
+    "specializations": ["Artificial Intelligence", "Data Science", "Cybersecurity", "Cloud Computing"],
+    "career_prospects": ["Software Engineer", "Data Scientist", "AI Engineer", "Full Stack Developer", "System Architect"],
+    "placement_avg_lpa": 7.5,
+    "placement_top_lpa": 25.0,
+    "top_recruiters": ["Google", "Microsoft", "Amazon", "TCS", "Infosys", "Wipro", "Zoho"],
+    "intake_year": "2025-26"
+  },
+  {
+    "id": "btech_ece",
+    "code": "ECE",
+    "name": "Electronics and Communication Engineering",
+    "full_name": "Bachelor of Technology in Electronics and Communication Engineering",
+    "degree": "B.Tech",
+    "duration": "4 years",
+    "total_seats": 90,
+    "description": "Focuses on electronic circuits, communication systems, signal processing, VLSI design, embedded systems, and wireless technologies. Ideal for students passionate about hardware and communication technologies.",
+    "eligibility": {
+      "min_marks_12th": 60.0,
+      "max_rank_general": 5000,
+      "max_rank_obc": 7000,
+      "max_rank_sc": 10000,
+      "max_rank_st": 13000,
+      "required_subjects": ["Physics", "Chemistry", "Mathematics"]
+    },
+    "fee_per_year": 420000,
+    "fee_breakdown": {
+      "tuition_fee": 375000,
+      "lab_fee": 20000,
+      "library_fee": 10000,
+      "other_charges": 15000
+    },
+    "specializations": ["VLSI Design", "Embedded Systems", "IoT", "5G Communication"],
+    "career_prospects": ["Electronics Engineer", "Embedded Systems Engineer", "VLSI Designer", "RF Engineer"],
+    "placement_avg_lpa": 6.0,
+    "placement_top_lpa": 18.0,
+    "top_recruiters": ["Intel", "Qualcomm", "Samsung", "ISRO", "DRDO", "L&T", "Bosch"],
+    "intake_year": "2025-26"
+  },
+  {
+    "id": "btech_me",
+    "code": "ME",
+    "name": "Mechanical Engineering",
+    "full_name": "Bachelor of Technology in Mechanical Engineering",
+    "degree": "B.Tech",
+    "duration": "4 years",
+    "total_seats": 90,
+    "description": "Covers thermodynamics, fluid mechanics, manufacturing processes, CAD/CAM, robotics, and materials science. Students develop skills to design, analyse, and manufacture mechanical systems.",
+    "eligibility": {
+      "min_marks_12th": 55.0,
+      "max_rank_general": 7000,
+      "max_rank_obc": 10000,
+      "max_rank_sc": 14000,
+      "max_rank_st": 18000,
+      "required_subjects": ["Physics", "Chemistry", "Mathematics"]
+    },
+    "fee_per_year": 400000,
+    "fee_breakdown": {
+      "tuition_fee": 355000,
+      "lab_fee": 20000,
+      "library_fee": 10000,
+      "other_charges": 15000
+    },
+    "specializations": ["Robotics and Automation", "Thermal Engineering", "Manufacturing Technology"],
+    "career_prospects": ["Mechanical Engineer", "Design Engineer", "Manufacturing Engineer", "Project Manager"],
+    "placement_avg_lpa": 5.5,
+    "placement_top_lpa": 15.0,
+    "top_recruiters": ["Tata Motors", "Mahindra", "BHEL", "Siemens", "Caterpillar", "L&T"],
+    "intake_year": "2025-26"
+  },
+  {
+    "id": "btech_ce",
+    "code": "CE",
+    "name": "Civil Engineering",
+    "full_name": "Bachelor of Technology in Civil Engineering",
+    "degree": "B.Tech",
+    "duration": "4 years",
+    "total_seats": 60,
+    "description": "Covers structural engineering, geotechnical engineering, transportation engineering, water resources, and urban planning. Students learn to design and build infrastructure projects.",
+    "eligibility": {
+      "min_marks_12th": 55.0,
+      "max_rank_general": 10000,
+      "max_rank_obc": 14000,
+      "max_rank_sc": 19000,
+      "max_rank_st": 24000,
+      "required_subjects": ["Physics", "Chemistry", "Mathematics"]
+    },
+    "fee_per_year": 380000,
+    "fee_breakdown": {
+      "tuition_fee": 335000,
+      "lab_fee": 20000,
+      "library_fee": 10000,
+      "other_charges": 15000
+    },
+    "specializations": ["Structural Engineering", "Environmental Engineering", "Transportation Engineering"],
+    "career_prospects": ["Civil Engineer", "Site Engineer", "Structural Designer", "Project Manager", "Urban Planner"],
+    "placement_avg_lpa": 5.0,
+    "placement_top_lpa": 12.0,
+    "top_recruiters": ["L&T Construction", "Shapoorji Pallonji", "DLF", "NHAI", "PWD", "AECOM"],
+    "intake_year": "2025-26"
+  },
+  {
+    "id": "btech_eee",
+    "code": "EEE",
+    "name": "Electrical and Electronics Engineering",
+    "full_name": "Bachelor of Technology in Electrical and Electronics Engineering",
+    "degree": "B.Tech",
+    "duration": "4 years",
+    "total_seats": 60,
+    "description": "Focuses on power systems, control systems, electric machines, renewable energy, and smart grids. Students gain skills to work in power generation, transmission, and distribution.",
+    "eligibility": {
+      "min_marks_12th": 60.0,
+      "max_rank_general": 6000,
+      "max_rank_obc": 8500,
+      "max_rank_sc": 12000,
+      "max_rank_st": 15000,
+      "required_subjects": ["Physics", "Chemistry", "Mathematics"]
+    },
+    "fee_per_year": 400000,
+    "fee_breakdown": {
+      "tuition_fee": 355000,
+      "lab_fee": 20000,
+      "library_fee": 10000,
+      "other_charges": 15000
+    },
+    "specializations": ["Power Systems", "Renewable Energy", "Control Systems", "Smart Grid"],
+    "career_prospects": ["Electrical Engineer", "Power Systems Engineer", "Control Engineer", "Energy Consultant"],
+    "placement_avg_lpa": 5.8,
+    "placement_top_lpa": 14.0,
+    "top_recruiters": ["NTPC", "BPCL", "ABB", "Siemens", "Schneider Electric", "Tata Power"],
+    "intake_year": "2025-26"
+  }
+]

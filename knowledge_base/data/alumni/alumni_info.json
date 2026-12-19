@@ -1,0 +1,117 @@
+{
+  "alumni_association": {
+    "name": "ABC College Alumni Association (ABCAA)",
+    "established": 1990,
+    "total_registered_alumni": 15000,
+    "chapters": ["Chennai", "Bangalore", "Mumbai", "Delhi", "Hyderabad", "USA Chapter", "UK Chapter"],
+    "website": "https://alumni.abccollege.edu",
+    "email": "alumni@abccollege.edu",
+    "linkedin_group": "https://linkedin.com/groups/abcaa",
+    "about": "The ABC College Alumni Association connects over 15,000 graduates across the globe, fostering professional networking, mentorship, and giving back to the institution."
+  },
+  "alumni_benefits": [
+    "Access to college library and digital resources",
+    "Alumni networking events and reunions",
+    "Job portal access for career transitions",
+    "Mentorship program participation",
+    "Continuing education and certification discounts",
+    "Campus recruitment priority for alumni referrals",
+    "Research collaboration opportunities",
+    "Guest lecture and adjunct faculty opportunities"
+  ],
+  "re_registration_process": {
+    "description": "If you have not yet registered with the alumni association, please complete the online registration.",
+    "steps": [
+      "Visit alumni.abccollege.edu",
+      "Click on 'Alumni Registration'",
+      "Enter your enrollment number and graduation year",
+      "Fill in current employment and contact details",
+      "Upload graduation certificate",
+      "Submit and receive alumni ID"
+    ],
+    "documents_needed": ["Graduation certificate or degree certificate", "Current employer ID or employment proof", "Recent passport photo"]
+  },
+  "higher_studies_guidance": {
+    "mtech_programs": {
+      "available": true,
+      "programs": ["M.Tech Computer Science", "M.Tech VLSI Design", "M.Tech Power Systems", "M.Tech Structural Engineering"],
+      "eligibility": "B.Tech with 60% aggregate and valid GATE score",
+      "fee_per_year": 120000,
+      "scholarships": "GATE scholars receive stipend of INR 12,400 per month from MHRD"
+    },
+    "mba_program": {
+      "available": true,
+      "program": "MBA (Technology Management)",
+      "eligibility": "Any graduate with valid CAT/MAT/XAT score",
+      "fee_per_year": 180000
+    },
+    "external_guidance": "Alumni pursuing higher studies at IITs, NITs, and international universities can connect with the alumni cell for mentorship and guidance."
+  },
+  "career_services": {
+    "job_portal": "alumni.abccollege.edu/jobs",
+    "mentorship_program": "Connect with senior alumni for career guidance through our mentorship platform.",
+    "startup_support": "Alumni Entrepreneurship Cell supports alumni startups with mentoring, funding connections, and co-working space access.",
+    "reference_letters": "Faculty members provide reference letters for alumni pursuing higher studies or career transitions."
+  },
+  "annual_events": [
+    {
+      "name": "Homecoming Day",
+      "month": "January",
+      "description": "Annual alumni meet with cultural programs, networking dinner, and award ceremony for distinguished alumni."
+    },
+    {
+      "name": "Alumni Tech Talk",
+      "month": "September",
+      "description": "Alumni share industry insights with current students through panel discussions and workshops."
+    },
+    {
+      "name": "Batch Reunions",
+      "frequency": "Every 5 years for each batch",
+      "description": "5-year batch reunions organised by the alumni association."
+    }
+  ],
+  "notable_alumni": [
+    {
+      "name": "Dr. Ramesh Kumar",
+      "batch": "1995",
+      "achievement": "Director of Research, IIT Madras"
+    },
+    {
+      "name": "Ms. Priya Sundaram",
+      "batch": "2005",
+      "achievement": "Co-founder, TechVentures (valued at 500 Cr)"
+    },
+    {
+      "name": "Mr. Arjun Nair",
+      "batch": "2010",
+      "achievement": "Senior Software Engineer, Google USA"
+    }
+  ],
+  "data_update_policy": {
+    "description": "We periodically call our alumni to update records including employment status, current organization, and higher studies information.",
+    "data_used_for": ["Alumni magazine", "Career services improvement", "Industry partnership facilitation", "Accreditation reports"],
+    "privacy": "All alumni data is kept strictly confidential and is not shared with third parties without explicit consent."
+  },
+  "faq": [
+    {
+      "question": "How do I get my duplicate degree certificate?",
+      "answer": "Submit a written request to the Registrar's office along with an affidavit, FIR copy (if lost due to theft), and a fee of 500 rupees. Processing takes 10 to 15 working days."
+    },
+    {
+      "question": "How can I update my contact details?",
+      "answer": "Log in to alumni.abccollege.edu and update your profile, or email alumni@abccollege.edu with your enrollment number and updated details."
+    },
+    {
+      "question": "Is there a referral bonus for alumni who refer new students?",
+      "answer": "Yes, alumni who successfully refer students who gain admission receive a referral acknowledgement and an Amazon voucher worth 2,000 rupees."
+    },
+    {
+      "question": "Can I come back to campus for research collaboration?",
+      "answer": "Absolutely. We welcome alumni for research collaboration. Please contact the respective department head or the alumni cell to arrange a visit."
+    },
+    {
+      "question": "How do I get a transcript for my overseas application?",
+      "answer": "Transcript requests can be made online at alumni.abccollege.edu. Processing takes 7 to 10 working days. Express processing of 2 to 3 days is available for an additional fee."
+    }
+  ]
+}

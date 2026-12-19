@@ -1,0 +1,162 @@
+[
+  {
+    "id": "adm_001",
+    "category": "admission",
+    "topic": "fee_structure",
+    "title": "B.Tech Computer Science Fee Structure",
+    "content": "The annual fee for B.Tech Computer Science program is 4 lakh 50 thousand rupees. This includes tuition fee of 4 lakhs, lab fee of 20 thousand, library fee of 10 thousand, and other charges of 20 thousand rupees. The total 4-year cost is approximately 18 lakh rupees excluding hostel and transport.",
+    "keywords": ["fee", "cost", "tuition", "computer science", "CSE", "annual fee", "charges", "how much"]
+  },
+  {
+    "id": "adm_002",
+    "category": "admission",
+    "topic": "fee_structure",
+    "title": "B.Tech ECE Fee Structure",
+    "content": "The annual fee for B.Tech Electronics and Communication Engineering is 4 lakh 20 thousand rupees. It includes tuition fee of 3 lakh 75 thousand, lab fee of 20 thousand, library fee of 10 thousand, and other charges of 15 thousand rupees.",
+    "keywords": ["fee", "cost", "ECE", "electronics", "communication", "annual fee"]
+  },
+  {
+    "id": "adm_003",
+    "category": "admission",
+    "topic": "fee_structure",
+    "title": "B.Tech Mechanical Engineering Fee Structure",
+    "content": "The annual fee for B.Tech Mechanical Engineering is 4 lakhs. Tuition fee is 3 lakh 55 thousand, lab fee 20 thousand, library fee 10 thousand, and other charges 15 thousand.",
+    "keywords": ["fee", "cost", "mechanical", "ME", "annual fee"]
+  },
+  {
+    "id": "adm_004",
+    "category": "admission",
+    "topic": "fee_structure",
+    "title": "Hostel and Transport Fee",
+    "content": "Hostel fee is 1 lakh rupees per year for both boys and girls. This includes food, Wi-Fi, and all basic amenities. Transport fee is 30 thousand rupees per year covering 25 routes across the city.",
+    "keywords": ["hostel", "accommodation", "transport", "bus", "fee", "stay", "room", "food"]
+  },
+  {
+    "id": "adm_005",
+    "category": "admission",
+    "topic": "scholarships",
+    "title": "Gold Merit Scholarship",
+    "content": "The Gold Merit Scholarship provides 100% tuition fee waiver for students who rank within top 500 in the entrance examination and score above 90% in 12th standard. The scholarship is renewable every year if the student maintains a CGPA above 8.5.",
+    "keywords": ["scholarship", "gold", "merit", "top 500", "rank", "fee waiver", "100 percent", "full scholarship"]
+  },
+  {
+    "id": "adm_006",
+    "category": "admission",
+    "topic": "scholarships",
+    "title": "Silver Merit Scholarship",
+    "content": "Students ranking within the top 1000 in entrance examination and scoring above 85% in 12th standard are eligible for the Silver Merit Scholarship, which provides 50% tuition fee waiver. Renewal requires maintaining CGPA above 8.0.",
+    "keywords": ["scholarship", "silver", "merit", "top 1000", "50 percent", "fee waiver"]
+  },
+  {
+    "id": "adm_007",
+    "category": "admission",
+    "topic": "scholarships",
+    "title": "Bronze Merit Scholarship",
+    "content": "The Bronze Merit Scholarship gives 25% tuition fee waiver to students ranking within 2000 and scoring above 80% in 12th standard. CGPA above 7.5 required for renewal.",
+    "keywords": ["scholarship", "bronze", "merit", "top 2000", "25 percent", "fee waiver"]
+  },
+  {
+    "id": "adm_008",
+    "category": "admission",
+    "topic": "scholarships",
+    "title": "SC ST Government Scholarship",
+    "content": "SC and ST students whose family income is below 2 lakh 50 thousand rupees are eligible for central and state government scholarship which covers full fee reimbursement. Students must apply separately on the scholarship portal. The scholarship is renewed every year provided the student passes all semester examinations.",
+    "keywords": ["scholarship", "SC", "ST", "scheduled caste", "scheduled tribe", "government", "reservation", "fee reimbursement"]
+  },
+  {
+    "id": "adm_009",
+    "category": "admission",
+    "topic": "scholarships",
+    "title": "OBC Scholarship",
+    "content": "OBC students with family income below 1 lakh 50 thousand rupees are eligible for central government OBC scholarship providing up to 1 lakh rupees per year. Apply on the National Scholarship Portal.",
+    "keywords": ["scholarship", "OBC", "other backward class", "government", "1 lakh"]
+  },
+  {
+    "id": "adm_010",
+    "category": "admission",
+    "topic": "scholarships",
+    "title": "Need Based Financial Aid",
+    "content": "Need-based financial aid is available for students from economically weaker sections with family income below 3 lakhs. It provides up to 50% tuition fee waiver subject to income verification. Student must maintain CGPA above 6.5 and re-submit income proof annually.",
+    "keywords": ["financial aid", "need based", "income", "poor", "economically weaker", "fee waiver"]
+  },
+  {
+    "id": "adm_011",
+    "category": "admission",
+    "topic": "eligibility",
+    "title": "CSE Eligibility Criteria",
+    "content": "For B.Tech Computer Science, the eligibility criteria are: minimum 60% marks in 12th standard with Physics Chemistry Mathematics, entrance rank within 3000 for General category, within 4500 for OBC, within 7000 for SC, and within 9000 for ST category students.",
+    "keywords": ["eligibility", "computer science", "CSE", "rank cutoff", "marks", "criteria", "qualify", "general", "OBC", "SC", "ST"]
+  },
+  {
+    "id": "adm_012",
+    "category": "admission",
+    "topic": "eligibility",
+    "title": "ECE Eligibility Criteria",
+    "content": "For B.Tech Electronics and Communication Engineering, eligibility requires minimum 60% in 12th, rank within 5000 for General, 7000 for OBC, 10000 for SC, 13000 for ST category.",
+    "keywords": ["eligibility", "ECE", "electronics", "rank cutoff", "criteria", "qualify"]
+  },
+  {
+    "id": "adm_013",
+    "category": "admission",
+    "topic": "eligibility",
+    "title": "Mechanical and Civil Engineering Eligibility",
+    "content": "For B.Tech Mechanical Engineering, eligibility requires 55% minimum marks in 12th and rank within 7000 for General category. For B.Tech Civil Engineering, 55% minimum marks and rank within 10000 for General category.",
+    "keywords": ["eligibility", "mechanical", "civil", "rank cutoff", "criteria"]
+  },
+  {
+    "id": "adm_014",
+    "category": "admission",
+    "topic": "process",
+    "title": "Admission Process",
+    "content": "Admission to ABC College is based on the State Engineering Entrance Examination rank. The process involves: registering on the college portal with SEEE rank, uploading documents, attending counselling on allotted date, paying admission fee of 10 thousand rupees, and completing enrollment.",
+    "keywords": ["admission", "process", "how to apply", "apply", "register", "counselling", "steps", "procedure"]
+  },
+  {
+    "id": "adm_015",
+    "category": "admission",
+    "topic": "process",
+    "title": "Documents Required for Admission",
+    "content": "Documents needed for admission include 10th and 12th mark sheets, SEEE rank card, community certificate for OBC SC ST students, transfer certificate, conduct certificate, birth certificate or TC as age proof, 6 passport size photographs, Aadhar card, and income certificate for scholarship.",
+    "keywords": ["documents", "certificates", "mark sheet", "transfer certificate", "requirements", "submit", "upload"]
+  },
+  {
+    "id": "adm_016",
+    "category": "admission",
+    "topic": "process",
+    "title": "Important Admission Dates 2025",
+    "content": "SEEE exam is held in May 2025. Results are declared in June 2025. Counselling starts in July 2025. Last date for admission is July 31, 2025. Classes begin in August 2025.",
+    "keywords": ["dates", "last date", "deadline", "schedule", "counselling date", "exam date", "2025"]
+  },
+  {
+    "id": "adm_017",
+    "category": "admission",
+    "topic": "courses",
+    "title": "Available B.Tech Programs",
+    "content": "ABC College offers five B.Tech programs: Computer Science Engineering with 120 seats, Electronics and Communication Engineering with 90 seats, Mechanical Engineering with 90 seats, Civil Engineering with 60 seats, and Electrical and Electronics Engineering with 60 seats. Total intake is 420 students per year.",
+    "keywords": ["courses", "programs", "branches", "what courses", "departments", "CSE", "ECE", "ME", "CE", "EEE", "seats", "intake"]
+  },
+  {
+    "id": "adm_018",
+    "category": "admission",
+    "topic": "placements",
+    "title": "Placement Statistics",
+    "content": "ABC College has a 92% placement rate. The average package is 6.5 lakh per annum. The highest package offered is 25 lakh per annum. Over 150 companies visit campus every year including Google, Microsoft, Amazon, Zoho, TCS, Infosys, and Wipro.",
+    "keywords": ["placement", "job", "salary", "package", "companies", "recruitment", "career", "LPA", "campus placement"]
+  },
+  {
+    "id": "adm_019",
+    "category": "admission",
+    "topic": "facilities",
+    "title": "Campus Facilities",
+    "content": "Campus facilities include separate boys and girls hostels with 800 total capacity, college transport with 25 routes, central library with 50 thousand books and digital access, state-of-the-art labs, sports facilities including cricket ground and gymnasium, canteen with subsidized meals, and 24/7 medical centre.",
+    "keywords": ["facilities", "hostel", "library", "labs", "sports", "canteen", "medical", "campus", "infrastructure"]
+  },
+  {
+    "id": "adm_020",
+    "category": "admission",
+    "topic": "fee_structure",
+    "title": "Education Loan",
+    "content": "Education loans are available through tie-up banks including State Bank of India, Union Bank, Canara Bank, and HDFC Bank. Loans up to 15 lakhs are available. Collateral-free loans up to 7.5 lakhs are available under government scheme. Interest rate is 7 to 9% per annum with moratorium for entire course duration plus one year.",
+    "keywords": ["loan", "education loan", "bank loan", "finance", "EMI", "interest", "collateral free"]
+  }
+]

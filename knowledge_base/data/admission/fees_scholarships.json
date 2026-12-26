@@ -1,0 +1,168 @@
+{
+  "fee_structure": {
+    "academic_year": "2025-26",
+    "courses": {
+      "Computer Science": {
+        "annual_fee": 450000,
+        "tuition_fee": 400000,
+        "lab_fee": 20000,
+        "library_fee": 10000,
+        "other_charges": 20000,
+        "hostel_fee_per_year": 100000,
+        "transport_fee_per_year": 30000
+      },
+      "Electronics and Communication Engineering": {
+        "annual_fee": 420000,
+        "tuition_fee": 375000,
+        "lab_fee": 20000,
+        "library_fee": 10000,
+        "other_charges": 15000,
+        "hostel_fee_per_year": 100000,
+        "transport_fee_per_year": 30000
+      },
+      "Mechanical Engineering": {
+        "annual_fee": 400000,
+        "tuition_fee": 355000,
+        "lab_fee": 20000,
+        "library_fee": 10000,
+        "other_charges": 15000,
+        "hostel_fee_per_year": 100000,
+        "transport_fee_per_year": 30000
+      },
+      "Civil Engineering": {
+        "annual_fee": 380000,
+        "tuition_fee": 335000,
+        "lab_fee": 20000,
+        "library_fee": 10000,
+        "other_charges": 15000,
+        "hostel_fee_per_year": 100000,
+        "transport_fee_per_year": 30000
+      },
+      "Electrical and Electronics Engineering": {
+        "annual_fee": 400000,
+        "tuition_fee": 355000,
+        "lab_fee": 20000,
+        "library_fee": 10000,
+        "other_charges": 15000,
+        "hostel_fee_per_year": 100000,
+        "transport_fee_per_year": 30000
+      }
+    },
+    "payment_schedule": {
+      "semester_1": "50% at admission",
+      "semester_2": "50% before semester 2 starts",
+      "note": "DD or online payment accepted"
+    },
+    "other_one_time_fees": {
+      "admission_fee": 10000,
+      "caution_deposit": 5000,
+      "examination_fee_per_sem": 2500
+    }
+  },
+  "scholarships": [
+    {
+      "id": "merit_rank_gold",
+      "name": "Gold Merit Scholarship",
+      "type": "merit",
+      "eligibility_criteria": {
+        "max_rank": 500,
+        "min_marks_12th": 90.0
+      },
+      "benefit": "100% tuition fee waiver",
+      "benefit_percentage": 100,
+      "renewable": true,
+      "renewal_criteria": "Maintain CGPA above 8.5",
+      "description": "Awarded to exceptional students who rank within top 500 in entrance examination and score above 90% in 12th standard. Full tuition fee waiver for all 4 years subject to academic performance."
+    },
+    {
+      "id": "merit_rank_silver",
+      "name": "Silver Merit Scholarship",
+      "type": "merit",
+      "eligibility_criteria": {
+        "max_rank": 1000,
+        "min_marks_12th": 85.0
+      },
+      "benefit": "50% tuition fee waiver",
+      "benefit_percentage": 50,
+      "renewable": true,
+      "renewal_criteria": "Maintain CGPA above 8.0",
+      "description": "Awarded to meritorious students ranking within top 1000. 50% tuition fee concession for all 4 years."
+    },
+    {
+      "id": "merit_rank_bronze",
+      "name": "Bronze Merit Scholarship",
+      "type": "merit",
+      "eligibility_criteria": {
+        "max_rank": 2000,
+        "min_marks_12th": 80.0
+      },
+      "benefit": "25% tuition fee waiver",
+      "benefit_percentage": 25,
+      "renewable": true,
+      "renewal_criteria": "Maintain CGPA above 7.5",
+      "description": "For students ranking within 2000 with 80% or above in 12th. 25% tuition fee reduction."
+    },
+    {
+      "id": "sc_st_scholarship",
+      "name": "SC/ST Government Scholarship",
+      "type": "government",
+      "eligibility_criteria": {
+        "categories": ["SC", "ST"],
+        "max_family_income": 250000
+      },
+      "benefit": "Full fee reimbursement from government",
+      "benefit_percentage": 100,
+      "renewable": true,
+      "renewal_criteria": "Pass all semester exams",
+      "description": "Central and state government scholarship for SC/ST students. Full fee reimbursement subject to government disbursement schedule. Students must apply separately on the scholarship portal."
+    },
+    {
+      "id": "obc_scholarship",
+      "name": "OBC Central Scholarship",
+      "type": "government",
+      "eligibility_criteria": {
+        "categories": ["OBC"],
+        "max_family_income": 150000
+      },
+      "benefit": "Up to 1 lakh rupees per year",
+      "benefit_percentage": null,
+      "renewable": true,
+      "renewal_criteria": "Pass all semester exams",
+      "description": "Central government scholarship for OBC students from economically weaker backgrounds. Up to 1 lakh per year subject to government approval."
+    },
+    {
+      "id": "sports_scholarship",
+      "name": "Sports Excellence Scholarship",
+      "type": "sports",
+      "eligibility_criteria": {
+        "requirement": "State or national level sports representation"
+      },
+      "benefit": "25% tuition fee waiver",
+      "benefit_percentage": 25,
+      "renewable": true,
+      "renewal_criteria": "Continue sports representation",
+      "description": "For students who have represented at state or national level sports. 25% tuition fee waiver."
+    },
+    {
+      "id": "need_based",
+      "name": "Need-Based Financial Aid",
+      "type": "need_based",
+      "eligibility_criteria": {
+        "max_family_income": 300000,
+        "min_marks_12th": 70.0
+      },
+      "benefit": "Up to 50% tuition fee waiver based on income",
+      "benefit_percentage": null,
+      "renewable": true,
+      "renewal_criteria": "Maintain CGPA above 6.5 and re-submit income proof",
+      "description": "Financial aid for economically weaker students who demonstrate academic merit. Income certificate from competent authority required."
+    }
+  ],
+  "loan_assistance": {
+    "bank_tie_ups": ["State Bank of India", "Union Bank of India", "Canara Bank", "HDFC Bank"],
+    "max_loan_amount": 1500000,
+    "interest_rate": "7-9% per annum (varies by bank and government schemes)",
+    "moratorium_period": "Course duration + 1 year",
+    "note": "Education loans available up to 15 lakhs. Collateral-free loans available up to 7.5 lakhs under government scheme."
+  }
+}

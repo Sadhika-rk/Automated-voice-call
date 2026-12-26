@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Vector store (built at runtime, not committed)
+vector_store/
+
+# Logs
+logs/
+*.log
+
+# Environment variables
+.env
+
+# Cache
+.cache/
+*.cache
+
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Sentence transformers model cache
+_pycache_/
+sentence_transformers_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Smoke test output
+smoke_result.txt
+smoke_out.txt

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "alm_001",
+    "category": "alumni",
+    "topic": "alumni_association",
+    "title": "ABC College Alumni Association",
+    "content": "The ABC College Alumni Association, known as ABCAA, was established in 1990 and has over 15,000 registered alumni worldwide. It has chapters in Chennai, Bangalore, Mumbai, Delhi, Hyderabad, USA, and UK. Alumni can register at alumni.abccollege.edu.",
+    "keywords": ["alumni association", "ABCAA", "register", "membership", "alumni network"]
+  },
+  {
+    "id": "alm_002",
+    "category": "alumni",
+    "topic": "alumni_benefits",
+    "title": "Benefits of Alumni Membership",
+    "content": "Registered alumni enjoy library and digital resource access, invitations to networking events and reunions, access to the alumni job portal for career transitions, participation in the mentorship program, discounts on continuing education courses, and opportunities for guest lectures and research collaboration.",
+    "keywords": ["benefits", "alumni membership", "advantages", "perks", "facilities", "access"]
+  },
+  {
+    "id": "alm_003",
+    "category": "alumni",
+    "topic": "re_registration",
+    "title": "How to Register with Alumni Association",
+    "content": "To register with the alumni association, visit alumni.abccollege.edu, click Alumni Registration, enter your enrollment number and graduation year, fill in current employment and contact details, upload your graduation certificate, and submit to receive your alumni ID.",
+    "keywords": ["register", "alumni registration", "how to", "enrollment number", "alumni ID"]
+  },
+  {
+    "id": "alm_004",
+    "category": "alumni",
+    "topic": "higher_studies",
+    "title": "M.Tech Programs for Alumni",
+    "content": "Alumni interested in higher studies can pursue M.Tech programs at ABC College. Programs available include M.Tech Computer Science, VLSI Design, Power Systems, and Structural Engineering. Eligibility requires B.Tech with 60% aggregate and a valid GATE score. GATE scholarship holders receive a stipend of 12 thousand 400 rupees per month. Annual fee is 1 lakh 20 thousand rupees.",
+    "keywords": ["higher studies", "M.Tech", "masters", "post graduation", "GATE", "PG", "continue studies"]
+  },
+  {
+    "id": "alm_005",
+    "category": "alumni",
+    "topic": "higher_studies",
+    "title": "MBA Program",
+    "content": "An MBA in Technology Management is available for alumni. Eligibility requires any graduation with a valid CAT, MAT, or XAT score. Annual fee is 1 lakh 80 thousand rupees.",
+    "keywords": ["MBA", "management", "higher studies", "CAT", "MAT", "masters"]
+  },
+  {
+    "id": "alm_006",
+    "category": "alumni",
+    "topic": "career_services",
+    "title": "Alumni Career Services",
+    "content": "The alumni cell provides a dedicated job portal at alumni.abccollege.edu/jobs for alumni seeking career transitions. A mentorship program connects alumni with senior professionals for career guidance. Alumni can also access startup support through the Alumni Entrepreneurship Cell for mentoring and funding connections.",
+    "keywords": ["career", "job", "placement", "career change", "job portal", "mentorship", "startup", "entrepreneurship"]
+  },
+  {
+    "id": "alm_007",
+    "category": "alumni",
+    "topic": "events",
+    "title": "Alumni Events",
+    "content": "Homecoming Day is held every January and is the main annual alumni meet with cultural programs and a networking dinner. Alumni Tech Talk is held in September where alumni share industry insights with current students. Batch reunions are organised every 5 years for each graduating batch.",
+    "keywords": ["events", "reunion", "homecoming", "meet", "gathering", "annual event", "batch reunion"]
+  },
+  {
+    "id": "alm_008",
+    "category": "alumni",
+    "topic": "records",
+    "title": "Duplicate Degree Certificate",
+    "content": "To obtain a duplicate degree certificate, submit a written request to the Registrar's office with an affidavit, FIR copy if the certificate was lost due to theft, and a fee of 500 rupees. Processing takes 10 to 15 working days.",
+    "keywords": ["duplicate certificate", "degree certificate", "lost certificate", "original", "copy"]
+  },
+  {
+    "id": "alm_009",
+    "category": "alumni",
+    "topic": "records",
+    "title": "Transcript for Overseas Application",
+    "content": "Transcripts for overseas university applications or job applications can be requested online at alumni.abccollege.edu. Standard processing takes 7 to 10 working days. Express processing of 2 to 3 days is available for an additional fee.",
+    "keywords": ["transcript", "overseas", "abroad", "university application", "migration certificate", "official document"]
+  },
+  {
+    "id": "alm_010",
+    "category": "alumni",
+    "topic": "data_update",
+    "title": "Purpose of Alumni Data Collection",
+    "content": "ABC College periodically collects updated alumni information including current employment status, organization, and higher studies status. This data is used for the alumni magazine, improving career services, facilitating industry partnerships, and meeting accreditation requirements. All data is kept strictly confidential and is not shared with third parties without consent.",
+    "keywords": ["data collection", "privacy", "why calling", "purpose", "information", "confidential", "data policy"]
+  },
+  {
+    "id": "alm_011",
+    "category": "alumni",
+    "topic": "records",
+    "title": "Updating Contact Details",
+    "content": "Alumni can update their contact details by logging in to alumni.abccollege.edu and editing their profile, or by emailing alumni@abccollege.edu with their enrollment number and updated information.",
+    "keywords": ["update", "contact details", "phone number", "address", "email", "profile update"]
+  },
+  {
+    "id": "alm_012",
+    "category": "alumni",
+    "topic": "referral",
+    "title": "Alumni Referral Program",
+    "content": "Alumni who refer prospective students who gain admission to ABC College receive a referral acknowledgement and an Amazon voucher worth 2000 rupees as a token of appreciation.",
+    "keywords": ["referral", "refer", "bonus", "reward", "voucher", "recommend student"]
+  }
+]

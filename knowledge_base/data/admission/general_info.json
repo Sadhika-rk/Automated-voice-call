@@ -1,0 +1,105 @@
+{
+  "college": {
+    "name": "ABC College of Engineering and Technology",
+    "established": 1985,
+    "accreditation": ["NAAC A+ Grade", "NBA Accredited", "NIRF Ranked"],
+    "affiliation": "Anna University / State Technical University",
+    "campus_area_acres": 85,
+    "location": "Chennai, Tamil Nadu",
+    "website": "https://www.abccollege.edu",
+    "phone": "+91-44-XXXX-XXXX",
+    "email": "admissions@abccollege.edu",
+    "about": "ABC College of Engineering and Technology is a premier institution with over 40 years of academic excellence. The college offers undergraduate and postgraduate programs in engineering and technology, with a strong focus on research, innovation, and industry collaboration."
+  },
+  "admission_process": {
+    "entrance_exam": "State Engineering Entrance Examination (SEEE)",
+    "steps": [
+      "Appear in SEEE and obtain rank",
+      "Register on college admission portal with SEEE rank",
+      "Upload 10th and 12th mark sheets, transfer certificate, and community certificate",
+      "Attend counselling on allotted date",
+      "Pay admission fee and confirm seat",
+      "Complete enrollment formalities"
+    ],
+    "documents_required": [
+      "10th Standard Mark Sheet (original + 2 copies)",
+      "12th Standard Mark Sheet (original + 2 copies)",
+      "SEEE Rank Card",
+      "Community Certificate (for OBC/SC/ST)",
+      "Transfer Certificate from previous institution",
+      "Conduct Certificate",
+      "Birth Certificate or 10th TC as age proof",
+      "Passport size photographs (6 copies)",
+      "Aadhar Card",
+      "Income Certificate (for need-based scholarship)"
+    ],
+    "important_dates_2025": {
+      "seee_exam": "May 2025",
+      "result_declaration": "June 2025",
+      "counselling_start": "July 2025",
+      "last_admission_date": "July 31, 2025",
+      "classes_start": "August 2025"
+    }
+  },
+  "facilities": {
+    "hostel": {
+      "available": true,
+      "boys_capacity": 500,
+      "girls_capacity": 300,
+      "fee_per_year": 100000,
+      "includes": "Food, Wi-Fi, security, sports facilities",
+      "description": "Separate hostel blocks for boys and girls with 24/7 security, canteen, Wi-Fi, and recreational facilities."
+    },
+    "transport": {
+      "available": true,
+      "routes_count": 25,
+      "fee_per_year": 30000,
+      "description": "College buses operate on 25 routes covering major areas of the city and surrounding regions."
+    },
+    "library": {
+      "books": 50000,
+      "journals": 150,
+      "digital_access": "IEEE Xplore, Springer, Elsevier",
+      "description": "Central library with 50,000+ books, 150 journals, and digital resource access."
+    },
+    "labs": "State-of-the-art laboratories for all departments with industry-grade equipment.",
+    "sports": "Cricket ground, football field, basketball courts, indoor games, gymnasium.",
+    "canteen": "Subsidized canteen serving vegetarian and non-vegetarian meals.",
+    "medical": "On-campus medical centre with qualified medical staff. 24/7 ambulance service."
+  },
+  "placements": {
+    "placement_cell": "Centre for Career Development (CCD)",
+    "placement_rate_percent": 92,
+    "highest_package_lpa": 25,
+    "average_package_lpa": 6.5,
+    "companies_visited_2024": 150,
+    "top_recruiters": ["Google", "Microsoft", "Amazon", "Zoho", "TCS", "Infosys", "Wipro", "HCL", "Cognizant", "Accenture"],
+    "internship_support": "Mandatory 6-month internship in final year. College facilitates placements with 150+ companies."
+  },
+  "faq": [
+    {
+      "question": "What is the last date for admission?",
+      "answer": "The last date for admission to the 2025-26 academic year is July 31, 2025. We recommend completing the process well before the deadline."
+    },
+    {
+      "question": "Is lateral entry available?",
+      "answer": "Yes, lateral entry is available for diploma holders into the second year of B.Tech programs. Separate counselling is held for lateral entry admissions."
+    },
+    {
+      "question": "Is ragging allowed on campus?",
+      "answer": "Absolutely not. ABC College has a zero-tolerance policy for ragging. The college has an active anti-ragging committee and strict disciplinary measures are in place."
+    },
+    {
+      "question": "What is the medium of instruction?",
+      "answer": "The medium of instruction is English for all technical programs."
+    },
+    {
+      "question": "Are there any entrance exams conducted by the college?",
+      "answer": "Admission is primarily based on the State Engineering Entrance Examination (SEEE) rank. The college does not conduct a separate entrance exam."
+    },
+    {
+      "question": "Can I change my course after joining?",
+      "answer": "Branch change is permitted after the first year for students who maintain a high CGPA, subject to seat availability. The request must be submitted within the first 15 days of the second year."
+    }
+  ]
+}

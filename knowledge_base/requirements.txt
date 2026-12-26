@@ -4,8 +4,8 @@ uvicorn[standard]==0.24.0
 python-multipart==0.0.6
 
 # Settings & validation
-pydantic==2.5.0
-pydantic-settings==2.1.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
 python-dotenv==1.0.0
 
 # FAISS vector store (CPU build — no GPU required)
@@ -15,7 +15,7 @@ faiss-cpu>=1.12.0
 sentence-transformers==2.3.1
 
 # Numerical
-numpy==1.26.2
+numpy>=1.24.0
 
 # HTTP (for integration tests)
 httpx==0.25.1

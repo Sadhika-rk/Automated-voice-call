@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ER Diagram — Voice Call Automation Database</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', sans-serif; background: #f1f5f9; color: #1e293b; padding: 24px; }
+  h1 { font-size: 1.5rem; font-weight: 700; text-align: center; margin-bottom: 4px; color: #1e293b; }
+  .subtitle { text-align: center; color: #64748b; font-size: 0.85rem; margin-bottom: 32px; }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+
+  .schema-block { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,.12); }
+  .schema-header { padding: 10px 16px; font-weight: 700; font-size: 0.8rem; letter-spacing: .05em; text-transform: uppercase; }
+  .schema-admission .schema-header      { background: #7c3aed; color: white; }
+  .schema-admission_call .schema-header { background: #a855f7; color: white; }
+  .schema-alumni .schema-header         { background: #ea580c; color: white; }
+  .schema-alumni_call .schema-header    { background: #f97316; color: white; }
+  .schema-admin .schema-header          { background: #0f766e; color: white; }
+  .schema-audit .schema-header          { background: #475569; color: white; }
+
+  .table-block { border-top: 1px solid #f1f5f9; }
+  .table-name { padding: 8px 16px 4px; font-weight: 600; font-size: 0.82rem; color: #334155; background: #f8fafc; }
+  .col-list { padding: 4px 16px 10px; }
+  .col-row { display: flex; align-items: center; gap: 8px; padding: 2px 0; font-size: 0.78rem; color: #475569; }
+  .pk { background: #fde68a; color: #92400e; border-radius: 3px; padding: 1px 5px; font-size: 0.65rem; font-weight: 700; }
+  .fk { background: #bfdbfe; color: #1e40af; border-radius: 3px; padding: 1px 5px; font-size: 0.65rem; font-weight: 700; }
+  .nn { color: #dc2626; font-size: 0.65rem; }
+  .col-type { color: #94a3b8; font-size: 0.72rem; margin-left: auto; }
+
+  .legend { display: flex; gap: 20px; justify-content: center; margin-top: 24px; flex-wrap: wrap; }
+  .legend-item { display: flex; align-items: center; gap: 6px; font-size: 0.8rem; color: #475569; }
+  .badge { border-radius: 3px; padding: 2px 6px; font-size: 0.65rem; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<h1>Database ER Diagram</h1>
+<p class="subtitle">Intelligent Voice Call Automation — Member 4 | 6 Schemas, 12 Tables</p>
+
+<div class="grid">
+
+  <!-- ADMIN SCHEMA -->
+  <div class="schema-block schema-admin">
+    <div class="schema-header">📋 admin schema</div>
+
+    <div class="table-block">
+      <div class="table-name">roles</div>
+      <div class="col-list">
+        <div class="col-row"><span class="pk">PK</span> id <span class="col-type">UUID</span></div>
+        <div class="col-row"><span class="nn">*</span> role_name <span class="col-type">VARCHAR(50) UNIQUE</span></div>
+        <div class="col-row">description <span class="col-type">TEXT</span></div>
+        <div class="col-row">created_at <span class="col-type">TIMESTAMPTZ</span></div>
+      </div>
+    </div>
+
+    <div class="table-block">
+      <div class="table-name">users</div>
+      <div class="col-list">
+        <div class="col-row"><span class="pk">PK</span> id <span class="col-type">UUID</span></div>
+        <div class="col-row"><span class="nn">*</span> full_name <span class="col-type">VARCHAR(100)</span></div>
+        <div class="col-row"><span class="nn">*</span> email <span class="col-type">VARCHAR(150) UNIQUE</span></div>
+        <div class="col-row"><span class="nn">*</span> hashed_password <span class="col-type">VARCHAR(255)</span></div>
+        <div class="col-row"><span class="fk">FK</span> role_id → roles.id <span class="col-type">UUID</span></div>
+        <div class="col-row">is_active <span class="col-type">BOOLEAN</span></div>
+        <div class="col-row">last_login <span class="col-type">TIMESTAMPTZ</span></div>
+        <div class="col-row">created_at / updated_at <span class="col-type">TIMESTAMPTZ</span></div>
+        <div class="col-row">created_by / updated_by <span class="col-type">UUID → users.id</span></div>
+      </div>
+    </div>
+
+    <div class="table-block">
+      <div class="table-name">sessions</div>
+      <div class="col-list">
+        <div class="col-row"><span class="pk">PK</span> id <span class="col-type">UUID</span></div>
+        <div class="col-row"><span class="fk">FK</span> user_id → users.id <span class="col-type">UUID</span></div>
+        <div class="col-row"><span class="nn">*</span> token <span class="col-type">TEXT UNIQUE</span></div>
+        <div class="col-row">ip_address <span class="col-type">VARCHAR(45)</span></div>
+        <div class="col-row"><span class="nn">*</span> expires_at <span class="col-type">TIMESTAMPTZ</span></div>
+        <div class="col-row">created_at <span class="col-type">TIMESTAMPTZ</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ADMISSION SCHEMA -->
+  <div class="schema-block schema-admission">
+    <div class="schema-header">🎓 admission schema</div>
+
+    <div class="table-block">
+      <div class="table-name">enquiries</div>
+      <div class="col-list">
+        <div class="col-row"><span class="pk">PK</span> id <span class="col-type">UUID</span></div>
+        <div class="col-row"><span class="nn">*</span> phone_number <span class="col-type">VARCHAR(20)</span></div>
+        <div class="col-row">name <span class="col-type">VARCHAR(100)</span></div>
+        <div class="col-row">email <span class="col-type">VARCHAR(150)</span></div>
+        <div class="col-row">entrance_rank <span class="col-type">INTEGER</span></div>
+        <div class="col-row">marks_12th <span class="col-type">NUMERIC(5,2)</span></div>
+        <div class="col-row">board <span class="col-type">VARCHAR(80)</span></div>
+        <div class="col-row">preferred_course <span class="col-type">VARCHAR(100)</span></div>
+        <div class="col-row">alternate_course <span class="col-type">VARCHAR(100)</span></div>
+        <div class="col-row">student_category <span class="col-type">VARCHAR(20) CHECK</span></div>
+        <div class="col-row">eligible <span class="col-type">BOOLEAN</span></div>
+        <div class="col-row">questions_asked <span class="col-type">TEXT[]</span></div>
+        <div class="col-row">follow_up_required <span class="col-type">BOOLEAN</span></div>
+        <div class="col-row">status <span class="col-type">VARCHAR(30) CHECK</span></div>
+        <div class="col-row">created_at / updated_at <span class="col-type">TIMESTAMPTZ</span></div>
+        <div class="col-row">created_by / updated_by <span class="col-type">UUID → admin.users</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ADMISSION_CALL SCHEMA -->
+  <div class="schema-block schema-admission_call">
+    <div class="schema-header">📞 admission_call schema</div>
+
+    <div class="table-block">
+      <div class="table-name">calls</div>
+      <div class="col-list">
+        <div class="col-row"><span class="pk">PK</span> id <span class="col-type">UUID</span></div>
+        <div class="col-row"><span class="nn">*</span> call_id <span class="col-type">VARCHAR(80) UNIQUE</span></div>
+        <div class="col-row">twilio_sid <span class="col-type">VARCHAR(80)</span></div>
+        <div class="col-row"><span class="nn">*</span> phone_number <span class="col-type">VARCHAR(20)</span></div>
+        <div class="col-row"><span class="fk">FK</span> enquiry_id → admission.enquiries <span class="col-type">UUID</span></div>
+        <div class="col-row">status <span class="col-type">VARCHAR(30) CHECK</span></div>
+        <div class="col-row">attempt_number <span class="col-type">INTEGER</span></div>
+        <div class="col-row">started_at / ended_at <span class="col-type">TIMESTAMPTZ</span></div>
+        <div class="col-row">duration_seconds <span class="col-type">INTEGER</span></div>
+        <div class="col-row">recording_url <span class="col-type">TEXT</span></div>
+        <div class="col-row">follow_up_required <span class="col-type">BOOLEAN</span></div>
+        <div class="col-row">created_at / updated_at <span class="col-type">TIMESTAMPTZ</span></div>
+      </div>
+    </div>
+
+    <div class="table-block">
+      <div class="table-name">transcripts</div>
+      <div class="col-list">
+        <div class="col-row"><span class="pk">PK</span> id <span class="col-type">UUID</span></div>
+        <div class="col-row"><span class="fk">FK</span> call_id_ref → calls.id <span class="col-type">UUID CASCADE</span></div>
+        <div class="col-row">full_transcript <span class="col-type">TEXT</span></div>
+        <div class="col-row">conversation_json <span class="col-type">JSONB</span></div>
+        <div class="col-row">total_turns <span class="col-type">INTEGER</span></div>
+        <div class="col-row">created_at <span class="col-type">TIMESTAMPTZ</span></div>
+      </div>
+    </div>
+
+    <div class="table-block">
+      <div class="table-name">follow_ups</div>
+      <div class="col-list">
+        <div class="col-row"><span class="pk">PK</span> id <span class="col-type">UUID</span></div>
+        <div class="col-row"><span class="fk">FK</span> call_id_ref → calls.id <span class="col-type">UUID CASCADE</span></div>
+        <div class="col-row"><span class="nn">*</span> scheduled_at <span class="col-type">TIMESTAMPTZ</span></div>
+        <div class="col-row">reason <span class="col-type">TEXT</span></div>
+        <div class="col-row">completed <span class="col-type">BOOLEAN</span></div>
+        <div class="col-row">completed_at <span class="col-type">TIMESTAMPTZ</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ALUMNI SCHEMA -->
+  <div class="schema-block schema-alumni">
+    <div class="schema-header">👨‍💼 alumni schema</div>
+
+    <div class="table-block">
+      <div class="table-name">profiles</div>
+      <div class="col-list">
+        <div class="col-row"><span class="pk">PK</span> id <span class="col-type">UUID</span></div>
+        <div class="col-row"><span class="nn">*</span> phone_number <span class="col-type">VARCHAR(20)</span></div>
+        <div class="col-row">name <span class="col-type">VARCHAR(100)</span></div>
+        <div class="col-row">email <span class="col-type">VARCHAR(150)</span></div>
+        <div class="col-row">graduation_year <span class="col-type">INTEGER</span></div>
+        <div class="col-row">degree <span class="col-type">VARCHAR(100)</span></div>
+        <div class="col-row">specialization <span class="col-type">VARCHAR(100)</span></div>
+        <div class="col-row">employment_status <span class="col-type">VARCHAR(30) CHECK</span></div>
+        <div class="col-row">organization <span class="col-type">VARCHAR(200)</span></div>
+        <div class="col-row">designation <span class="col-type">VARCHAR(100)</span></div>
+        <div class="col-row">higher_studies <span class="col-type">BOOLEAN</span></div>
+        <div class="col-row">higher_studies_institution <span class="col-type">VARCHAR(200)</span></div>
+        <div class="col-row">salary_range <span class="col-type">VARCHAR(30) CHECK</span></div>
+        <div class="col-row">willing_to_mentor <span class="col-type">BOOLEAN</span></div>
+        <div class="col-row">linkedin_profile <span class="col-type">TEXT</span></div>
+        <div class="col-row">created_at / updated_at <span class="col-type">TIMESTAMPTZ</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ALUMNI_CALL SCHEMA -->
+  <div class="schema-block schema-alumni_call">
+    <div class="schema-header">📱 alumni_call schema</div>
+
+    <div class="table-block">
+      <div class="table-name">calls</div>
+      <div class="col-list">
+        <div class="col-row"><span class="pk">PK</span> id <span class="col-type">UUID</span></div>
+        <div class="col-row"><span class="nn">*</span> call_id <span class="col-type">VARCHAR(80) UNIQUE</span></div>
+        <div class="col-row">twilio_sid <span class="col-type">VARCHAR(80)</span></div>
+        <div class="col-row"><span class="nn">*</span> phone_number <span class="col-type">VARCHAR(20)</span></div>
+        <div class="col-row"><span class="fk">FK</span> alumni_id → alumni.profiles <span class="col-type">UUID</span></div>
+        <div class="col-row">status <span class="col-type">VARCHAR(30) CHECK</span></div>
+        <div class="col-row">attempt_number <span class="col-type">INTEGER</span></div>
+        <div class="col-row">started_at / ended_at <span class="col-type">TIMESTAMPTZ</span></div>
+        <div class="col-row">duration_seconds <span class="col-type">INTEGER</span></div>
+        <div class="col-row">recording_url <span class="col-type">TEXT</span></div>
+        <div class="col-row">follow_up_required <span class="col-type">BOOLEAN</span></div>
+      </div>
+    </div>
+
+    <div class="table-block">
+      <div class="table-name">transcripts</div>
+      <div class="col-list">
+        <div class="col-row"><span class="pk">PK</span> id <span class="col-type">UUID</span></div>
+        <div class="col-row"><span class="fk">FK</span> call_id_ref → calls.id <span class="col-type">UUID CASCADE</span></div>
+        <div class="col-row">full_transcript <span class="col-type">TEXT</span></div>
+        <div class="col-row">conversation_json <span class="col-type">JSONB</span></div>
+        <div class="col-row">total_turns <span class="col-type">INTEGER</span></div>
+      </div>
+    </div>
+
+    <div class="table-block">
+      <div class="table-name">follow_ups</div>
+      <div class="col-list">
+        <div class="col-row"><span class="pk">PK</span> id <span class="col-type">UUID</span></div>
+        <div class="col-row"><span class="fk">FK</span> call_id_ref → calls.id <span class="col-type">UUID CASCADE</span></div>
+        <div class="col-row"><span class="nn">*</span> scheduled_at <span class="col-type">TIMESTAMPTZ</span></div>
+        <div class="col-row">reason / completed <span class="col-type">TEXT / BOOLEAN</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- AUDIT SCHEMA -->
+  <div class="schema-block schema-audit">
+    <div class="schema-header">🔍 audit schema</div>
+
+    <div class="table-block">
+      <div class="table-name">logs</div>
+      <div class="col-list">
+        <div class="col-row"><span class="pk">PK</span> id <span class="col-type">BIGSERIAL</span></div>
+        <div class="col-row"><span class="nn">*</span> schema_name <span class="col-type">VARCHAR(50)</span></div>
+        <div class="col-row"><span class="nn">*</span> table_name <span class="col-type">VARCHAR(100)</span></div>
+        <div class="col-row"><span class="nn">*</span> operation <span class="col-type">INSERT|UPDATE|DELETE</span></div>
+        <div class="col-row">record_id <span class="col-type">TEXT (UUID as text)</span></div>
+        <div class="col-row">old_data <span class="col-type">JSONB (before change)</span></div>
+        <div class="col-row">new_data <span class="col-type">JSONB (after change)</span></div>
+        <div class="col-row">changed_by <span class="col-type">TEXT</span></div>
+        <div class="col-row">changed_at <span class="col-type">TIMESTAMPTZ</span></div>
+      </div>
+    </div>
+  </div>
+
+</div><!-- end grid -->
+
+<div class="legend">
+  <div class="legend-item"><span class="badge" style="background:#fde68a;color:#92400e">PK</span> Primary Key</div>
+  <div class="legend-item"><span class="badge" style="background:#bfdbfe;color:#1e40af">FK</span> Foreign Key</div>
+  <div class="legend-item"><span style="color:#dc2626;font-weight:700">*</span> NOT NULL</div>
+  <div class="legend-item">All audit triggers auto-fire on INSERT / UPDATE / DELETE</div>
+</div>
+
+</body>
+</html>

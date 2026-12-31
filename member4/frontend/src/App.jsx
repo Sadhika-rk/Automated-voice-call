@@ -6,6 +6,8 @@
 import { BrowserRouter, Routes, Route, NavLink, Navigate } from "react-router-dom";
 import Dashboard from "./pages/Dashboard";
 import Calls     from "./pages/Calls";
+import Alumni    from "./pages/Alumni";
+import Demo      from "./pages/Demo";
 import Login     from "./pages/Login";
 
 function Sidebar() {
@@ -25,8 +27,10 @@ function Sidebar() {
       </div>
 
       <nav className="p-3 space-y-1 flex-1">
-        <NavLink to="/"      end className={navClass}>📊 Dashboard</NavLink>
-        <NavLink to="/calls"     className={navClass}>📞 Call History</NavLink>
+        <NavLink to="/"       end className={navClass}>📊 Dashboard</NavLink>
+        <NavLink to="/calls"      className={navClass}>📞 Call History</NavLink>
+        <NavLink to="/alumni"     className={navClass}>👨‍💼 Alumni</NavLink>
+        <NavLink to="/demo"       className={navClass}>🎬 Live Demo</NavLink>
       </nav>
 
       <div className="p-4 border-t border-gray-100">
@@ -70,6 +74,16 @@ export default function App() {
         <Route path="/calls" element={
           <PrivateRoute>
             <Layout><Calls /></Layout>
+          </PrivateRoute>
+        } />
+        <Route path="/demo" element={
+          <PrivateRoute>
+            <Layout><Demo /></Layout>
+          </PrivateRoute>
+        } />
+        <Route path="/alumni" element={
+          <PrivateRoute>
+            <Layout><Alumni /></Layout>
           </PrivateRoute>
         } />
       </Routes>

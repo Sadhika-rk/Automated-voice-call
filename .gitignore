@@ -51,10 +51,10 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# Database
+# Database — ignore SQLite only, NOT PostgreSQL .sql scripts
 *.db
 *.sqlite3
-*.sql
+# *.sql  ← removed so database scripts can be tracked in git
 
 # Testing
 .coverage

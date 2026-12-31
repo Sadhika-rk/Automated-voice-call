@@ -48,5 +48,5 @@ python-json-logger==2.0.7
 # Audio processing (if needed)
 pydub==0.25.1
 
-# CORS
-python-cors==1.0.0
+# CORS (handled by fastapi middleware — no separate package needed)
+# python-cors==1.0.0  ← removed, does not exist on PyPI
